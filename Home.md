@@ -1,6 +1,6 @@
 # Azurite/Bluewood Mod Wiki
 
-非官方中文 Wiki，由社区维护。  
+由官方创建的非官方中文 Wiki，由社区/官方维护。  
 模组作者：[FI0m9ySans](https://space.bilibili.com/2036076673)  
 模组下载：[Modrinth 页面](https://modrinth.com/mod/azuritebluewood-mods)
 

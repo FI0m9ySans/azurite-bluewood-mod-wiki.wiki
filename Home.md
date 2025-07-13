@@ -29,3 +29,9 @@
 ## 📷 预览图
 ![蓝树](https://cdn.modrinth.com/data/cached_images/1d6b56d396a56cc6bd4731171566c342d530869f.png)
 ![维度](https://cdn.modrinth.com/data/cached_images/8c83ea4f04e45d5ce96fa23f4cfd389c3b52b2a8.png)
+
+
+
+
+
+| ⭐ 4.7 / 5 | 12 条 | 2025-07-13 by @xiaoming |

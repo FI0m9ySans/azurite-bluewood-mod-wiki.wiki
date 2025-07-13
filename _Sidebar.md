@@ -10,4 +10,4 @@
 
 ## 🗳️ 玩家评分
 - [前往评分区](https://github.com/你的用户名/azurite-bluewood-mod-wiki/discussions/categories/评分-反馈)
-- 已有 12 条评价，平均 4.7/5 ⭐
+- 已有 0 条评价，平均 0/5 ⭐
